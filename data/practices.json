@@ -1,0 +1,22 @@
+[
+    {
+        "id": 0,
+        "idSubject": 0,
+        "name": "qwesaf",
+        "numberPractice": 1,
+        "description": "qfqsdqqwe",
+        "condition": "проверено",
+        "createdPracticeAt": "16-11-2025",
+        "dateComplete": null
+    },
+    {
+        "id": 1,
+        "idSubject": 1,
+        "name": "agasgaga",
+        "numberPractice": 1,
+        "description": "AGSDGADR",
+        "condition": "не проверено",
+        "createdPracticeAt": "17-11-2025",
+        "dateComplete": null
+    }
+]
